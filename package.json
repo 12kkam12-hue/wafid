@@ -1,0 +1,12 @@
+{
+  "name": "wafed-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "admin": "node create-admin.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

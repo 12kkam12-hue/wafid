@@ -1,0 +1,762 @@
+[
+ {
+  "type": "gov",
+  "ar": "جامعة القاهرة",
+  "en": "Cairo University",
+  "de": "Universität Kairo"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة الإسكندرية",
+  "en": "Alexandria University",
+  "de": "Universität Alexandria"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة عين شمس",
+  "en": "Ain Shams University",
+  "de": "Universität Ain Shams",
+  "fee": "feeAin"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة أسيوط",
+  "en": "Assiut University",
+  "de": "Universität Assiut",
+  "fee": "feeAssiut"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة طنطا",
+  "en": "Tanta University",
+  "de": "Universität Tanta"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة المنصورة",
+  "en": "Mansoura University",
+  "de": "Universität Mansura"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة الزقازيق",
+  "en": "Zagazig University",
+  "de": "Universität Zagazig"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة العاصمة",
+  "en": "Capital University",
+  "de": "Universität Capital"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة المنيا",
+  "en": "Minia University",
+  "de": "Universität Minia"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة المنوفية",
+  "en": "Menoufia University",
+  "de": "Universität Menoufia"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة قناة السويس",
+  "en": "Suez Canal University",
+  "de": "Universität Sueskanal"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة قنا",
+  "en": "Qena University",
+  "de": "Universität Qena"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة بني سويف",
+  "en": "Beni-Suef University",
+  "de": "Universität Beni Suef"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة الفيوم",
+  "en": "Fayoum University",
+  "de": "Universität Fayyum"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة بنها",
+  "en": "Benha University",
+  "de": "Universität Benha"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة كفر الشيخ",
+  "en": "Kafrelsheikh University",
+  "de": "Universität Kafr asch-Schaich"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة سوهاج",
+  "en": "Sohag University",
+  "de": "Universität Sohag"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة بورسعيد",
+  "en": "Port Said University",
+  "de": "Universität Port Said"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة دمنهور",
+  "en": "Damanhour University",
+  "de": "Universität Damanhur"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة أسوان",
+  "en": "Aswan University",
+  "de": "Universität Assuan"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة دمياط",
+  "en": "Damietta University",
+  "de": "Universität Damiette"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة السويس",
+  "en": "Suez University",
+  "de": "Universität Sues"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة مدينة السادات",
+  "en": "Sadat City University",
+  "de": "Universität Sadat City"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة العريش",
+  "en": "Arish University",
+  "de": "Universität Al-Arisch"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة الوادي الجديد",
+  "en": "New Valley University",
+  "de": "Universität New Valley"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة مطروح",
+  "en": "Matrouh University",
+  "de": "Universität Matruh"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة الأقصر",
+  "en": "Luxor University",
+  "de": "Universität Luxor"
+ },
+ {
+  "type": "gov",
+  "ar": "جامعة الغردقة",
+  "en": "Hurghada University",
+  "de": "Universität Hurghada"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة 6 أكتوبر",
+  "en": "October 6 University",
+  "de": "October 6 University",
+  "fee": "feeO6"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة أكتوبر للعلوم الحديثة والآداب",
+  "en": "October University for Modern Sciences and Arts (MSA)",
+  "de": "October University for Modern Sciences and Arts (MSA)"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة مصر للعلوم والتكنولوجيا",
+  "en": "Misr University for Science and Technology",
+  "de": "Misr University for Science and Technology"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة مصر الدولية",
+  "en": "Misr International University",
+  "de": "Misr International University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الألمانية بالقاهرة",
+  "en": "German University in Cairo (GUC)",
+  "de": "German University in Cairo (GUC)"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الأهرام الكندية",
+  "en": "Ahram Canadian University",
+  "de": "Ahram Canadian University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة البريطانية في مصر",
+  "en": "British University in Egypt",
+  "de": "British University in Egypt"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الحديثة للتكنولوجيا والمعلومات",
+  "en": "Modern University for Technology and Information",
+  "de": "Modern University for Technology and Information"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة سيناء",
+  "en": "Sinai University",
+  "de": "Sinai University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة فاروس بالإسكندرية",
+  "en": "Pharos University in Alexandria",
+  "de": "Pharos University in Alexandria"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة النهضة ببني سويف",
+  "en": "Nahda University in Beni Suef",
+  "de": "Nahda University in Beni Suef"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة المستقبل",
+  "en": "Future University in Egypt",
+  "de": "Future University in Egypt"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة المصرية الروسية",
+  "en": "Egyptian Russian University",
+  "de": "Egyptian Russian University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الدلتا للعلوم والتكنولوجيا",
+  "en": "Delta University for Science and Technology",
+  "de": "Delta University for Science and Technology"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة هليوبوليس",
+  "en": "Heliopolis University",
+  "de": "Heliopolis University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الجيزة الجديدة",
+  "en": "Newgiza University",
+  "de": "Newgiza University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة دراية بالمنيا",
+  "en": "Deraya University",
+  "de": "Deraya University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة بدر",
+  "en": "Badr University",
+  "de": "Badr University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة حورس",
+  "en": "Horus University",
+  "de": "Horus University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة المصرية الصينية",
+  "en": "Egyptian Chinese University",
+  "de": "Egyptian Chinese University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة ميريت",
+  "en": "Merit University",
+  "de": "Merit University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة سفنكس",
+  "en": "Sphinx University",
+  "de": "Sphinx University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة السلام",
+  "en": "Al Salam University",
+  "de": "Al Salam University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة بدر بأسيوط",
+  "en": "Badr University in Assiut",
+  "de": "Badr University in Assiut"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الصالحية الجديدة",
+  "en": "New Salhia University",
+  "de": "New Salhia University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الحياة",
+  "en": "Al Hayah University",
+  "de": "Al Hayah University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة مايو",
+  "en": "May University",
+  "de": "May University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الريادة للعلوم والتكنولوجيا",
+  "en": "Al Ryada University for Science and Technology",
+  "de": "Al Ryada University for Science and Technology"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة الابتكار",
+  "en": "Innovation University",
+  "de": "Innovation University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة المدينة بالقاهرة",
+  "en": "Al Madina University in Cairo",
+  "de": "Al Madina University in Cairo"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة رشيد",
+  "en": "Rashid University",
+  "de": "Rashid University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة باديا",
+  "en": "Badya University",
+  "de": "Badya University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة وادي النيل بالفيوم",
+  "en": "Nile Valley University in Fayoum",
+  "de": "Nile Valley University in Fayoum"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة اللوتس",
+  "en": "Lotus University",
+  "de": "Lotus University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة العبور للعلوم والتكنولوجيا",
+  "en": "Obour University for Science and Technology",
+  "de": "Obour University for Science and Technology"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة ممفيس",
+  "en": "Memphis University",
+  "de": "Memphis University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة شرق العاصمة",
+  "en": "East Capital University",
+  "de": "East Capital University"
+ },
+ {
+  "type": "private",
+  "ar": "جامعة مصر الجديدة",
+  "en": "New Misr University",
+  "de": "New Misr University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الملك سلمان الدولية",
+  "en": "King Salman International University",
+  "de": "King Salman International University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة العلمين الدولية",
+  "en": "Alamein International University",
+  "de": "Alamein International University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الجلالة",
+  "en": "Galala University",
+  "de": "Galala University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة المنصورة الجديدة",
+  "en": "New Mansoura University",
+  "de": "New Mansoura University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة المصرية للتعلم الإلكتروني",
+  "en": "Egyptian E-Learning University",
+  "de": "Egyptian E-Learning University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة النيل",
+  "en": "Nile University",
+  "de": "Nile University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الفرنسية في مصر",
+  "en": "French University in Egypt",
+  "de": "French University in Egypt"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة مصر للمعلوماتية",
+  "en": "Egypt University of Informatics",
+  "de": "Egypt University of Informatics"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة حلوان الأهلية",
+  "en": "Helwan National University",
+  "de": "Helwan National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة المنصورة الأهلية",
+  "en": "Mansoura National University",
+  "de": "Mansoura National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة بنها الأهلية",
+  "en": "Benha National University",
+  "de": "Benha National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة المنوفية الأهلية",
+  "en": "Menoufia National University",
+  "de": "Menoufia National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة بني سويف الأهلية",
+  "en": "Beni-Suef National University",
+  "de": "Beni-Suef National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة أسيوط الأهلية",
+  "en": "Assiut National University",
+  "de": "Assiut National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة جنوب الوادي الأهلية",
+  "en": "South Valley National University",
+  "de": "South Valley National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة المنيا الأهلية",
+  "en": "Minia National University",
+  "de": "Minia National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة شرق بورسعيد الأهلية",
+  "en": "East Port Said National University",
+  "de": "East Port Said National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الإسكندرية الأهلية",
+  "en": "Alexandria National University",
+  "de": "Alexandria National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الزقازيق الأهلية",
+  "en": "Zagazig National University",
+  "de": "Zagazig National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الإسماعيلية الجديدة الأهلية",
+  "en": "New Ismailia National University",
+  "de": "New Ismailia National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة السويس الأهلية",
+  "en": "Suez National University",
+  "de": "Suez National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة دمنهور الأهلية",
+  "en": "Damanhour National University",
+  "de": "Damanhour National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة القاهرة الأهلية",
+  "en": "Cairo National University",
+  "de": "Cairo National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة عين شمس الأهلية",
+  "en": "Ain Shams National University",
+  "de": "Ain Shams National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة سوهاج الأهلية",
+  "en": "Sohag National University",
+  "de": "Sohag National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة كفر الشيخ الأهلية",
+  "en": "Kafrelsheikh National University",
+  "de": "Kafrelsheikh National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الوادي الجديد الأهلية",
+  "en": "New Valley National University",
+  "de": "New Valley National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الفيوم الأهلية",
+  "en": "Fayoum National University",
+  "de": "Fayoum National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة طنطا الأهلية",
+  "en": "Tanta National University",
+  "de": "Tanta National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة الأقصر الأهلية",
+  "en": "Luxor National University",
+  "de": "Luxor National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة دمياط الأهلية",
+  "en": "Damietta National University",
+  "de": "Damietta National University"
+ },
+ {
+  "type": "national",
+  "ar": "جامعة مدينة السادات الأهلية",
+  "en": "Sadat City National University",
+  "de": "Sadat City National University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة القاهرة الجديدة التكنولوجية",
+  "en": "New Cairo Technological University",
+  "de": "New Cairo Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة الدلتا التكنولوجية",
+  "en": "Delta Technological University",
+  "de": "Delta Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة بني سويف التكنولوجية",
+  "en": "Beni-Suef Technological University",
+  "de": "Beni-Suef Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة أسيوط الجديدة التكنولوجية",
+  "en": "New Assiut Technological University",
+  "de": "New Assiut Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة برج العرب التكنولوجية",
+  "en": "Borg El Arab Technological University",
+  "de": "Borg El Arab Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة طيبة التكنولوجية",
+  "en": "Thebes Technological University",
+  "de": "Thebes Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة 6 أكتوبر التكنولوجية",
+  "en": "6th of October Technological University",
+  "de": "6th of October Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة سمنود التكنولوجية",
+  "en": "Samannoud Technological University",
+  "de": "Samannoud Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة شرق بورسعيد التكنولوجية",
+  "en": "East Port Said Technological University",
+  "de": "East Port Said Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة حلوان التكنولوجية الدولية",
+  "en": "Helwan International Technological University",
+  "de": "Helwan International Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة الفيوم التكنولوجية الدولية",
+  "en": "Fayoum International Technological University",
+  "de": "Fayoum International Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة أسيوط التكنولوجية الدولية",
+  "en": "Assiut International Technological University",
+  "de": "Assiut International Technological University"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة السويدي للتكنولوجيا",
+  "en": "Elsewedy University of Technology",
+  "de": "Elsewedy University of Technology"
+ },
+ {
+  "type": "tech",
+  "ar": "جامعة ساكسوني مصر للتكنولوجيا",
+  "en": "Saxony Egypt University of Technology",
+  "de": "Saxony Egypt University of Technology"
+ },
+ {
+  "type": "intl",
+  "ar": "الجامعة الأمريكية بالقاهرة",
+  "en": "The American University in Cairo",
+  "de": "The American University in Cairo",
+  "fee": "feeAuc"
+ },
+ {
+  "type": "intl",
+  "ar": "الجامعة المصرية اليابانية للعلوم والتكنولوجيا",
+  "en": "Egypt-Japan University of Science and Technology",
+  "de": "Egypt-Japan University of Science and Technology"
+ },
+ {
+  "type": "intl",
+  "ar": "الجامعة الألمانية الدولية (GIU)",
+  "en": "German International University (GIU)",
+  "de": "German International University (GIU)"
+ },
+ {
+  "type": "intl",
+  "ar": "جامعة إسلسكا",
+  "en": "ESLSCA University",
+  "de": "ESLSCA University"
+ },
+ {
+  "type": "intl",
+  "ar": "جامعة برلين الألمانية بالجونة",
+  "en": "TU Berlin Campus El Gouna",
+  "de": "TU Berlin Campus El Gouna"
+ },
+ {
+  "type": "intl",
+  "ar": "جامعة سنجور",
+  "en": "Senghor University",
+  "de": "Senghor University"
+ },
+ {
+  "type": "branch",
+  "ar": "مؤسسة الجامعات الكندية (جزيرة الأمير إدوارد)",
+  "en": "Universities of Canada in Egypt (UPEI)",
+  "de": "Universities of Canada in Egypt (UPEI)"
+ },
+ {
+  "type": "branch",
+  "ar": "مؤسسة المعرفة الدولية (كوفنتري ونوفا)",
+  "en": "The Knowledge Hub Universities (Coventry, NOVA)",
+  "de": "The Knowledge Hub Universities (Coventry, NOVA)"
+ },
+ {
+  "type": "branch",
+  "ar": "مؤسسة جلوبال (هيرتفوردشاير)",
+  "en": "Global Academic Foundation (Hertfordshire)",
+  "de": "Global Academic Foundation (Hertfordshire)"
+ },
+ {
+  "type": "branch",
+  "ar": "الجامعات الأوروبية (لندن، شرق لندن، لانكشاير)",
+  "en": "European Universities in Egypt (London, East London, Lancashire)",
+  "de": "European Universities in Egypt (London, East London, Lancashire)"
+ },
+ {
+  "type": "branch",
+  "ar": "مؤسسة مودرن جروب (كازان وسان بطرسبرج)",
+  "en": "Modern Group Foundation (Kazan, Saint Petersburg)",
+  "de": "Modern Group Foundation (Kazan, Saint Petersburg)"
+ },
+ {
+  "type": "other",
+  "ar": "جامعة العلوم والتكنولوجيا بمدينة زويل",
+  "en": "Zewail City of Science and Technology",
+  "de": "Zewail City of Science and Technology"
+ },
+ {
+  "type": "other",
+  "ar": "الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري",
+  "en": "Arab Academy for Science, Technology and Maritime Transport",
+  "de": "Arab Academy for Science, Technology and Maritime Transport"
+ },
+ {
+  "type": "other",
+  "ar": "الجامعة العربية المفتوحة",
+  "en": "Arab Open University",
+  "de": "Arab Open University"
+ }
+]
