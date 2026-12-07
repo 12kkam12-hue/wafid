@@ -1,0 +1,2 @@
+# wafid
+for foriegn studies 
